@@ -17,9 +17,9 @@ cd "$ABSDIR"/..
 
 VERSION=`cat version`
 
-make clean
 make
 
+rm -rf "$TARGET"
 mkdir -p "$TARGET"
 cp "$ABSDIR/tg-timer.wxs" "$TARGET"
 cp "$ABSDIR/LICENSE.rtf" "$TARGET"
