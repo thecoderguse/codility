@@ -1,4 +1,4 @@
-# fudoki
+# paste
 
 The program marksteps is distributed under the GNU GPL license version 2. The full
 source code of marksteps is available at
